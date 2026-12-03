@@ -1,7 +1,7 @@
 #  Araç Kiralama Sistem
 C# ile geliştirilmiş masaüstü araç kiralama yönetim uygulaması.
 
-## 🔧 Özellikler
+##  Özellikler
 - Araç ekleme, silme, güncelleme
 - Müşteri kaydı ve takibi
 - Kiralama işlemleri ve tarih yönetimi
